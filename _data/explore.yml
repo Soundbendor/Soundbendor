@@ -1,5 +1,6 @@
 # Everything on the Explore page (/explore/), and the source of the Home carousels and the Research page's
 # "Try it / Data" lines. One entry per item; list order = order within each section on the Explore page.
+# Demos: newest associated paper (or project) first (Patrick, 2026-11-29); keep `short` to about 115-130 characters so cards match.
 # Only public, verified links. No repo links for Streamlit demos (Patrick, 2026-11-25): repos only for datasets and code.
 #
 #   name     item name                       kind   Demo | Curiosity | Dataset | Code
@@ -22,18 +23,6 @@
 #   facts    label: value pairs for the fact sheet (Contents, Labels, Format, License, ...); leave unknown ones out
 
 # ---------- Demos ----------
-- name: "Mood Playlist"
-  kind: Demo
-  area: music-emotion
-  url: "https://mood-playlist.streamlit.app/"
-  short: "Build a playlist that moves smoothly from one song's mood to another's, one step at a time, plotted on the valence–arousal map."
-  image: "img/home/featured-mood-playlist.png"
-  alt: "A 15-song playlist path on the valence–arousal map, rising from How Can I Help You Say Goodbye by Patty Loveless to 1963 by Rachael Yamagata, with nine songs labeled"
-  people: ["shaurya-gaur"]
-  paper: "gaur2024generating"
-  home: 1
-  description: "Pick a starting song and a destination song, and the demo builds a playlist that moves smoothly from one mood to the other, one step at a time across the valence–arousal map. It runs the k-nearest-neighbor playlist algorithm Shaurya Gaur developed from an NCUR project into an Honors thesis and an EvoMUSART paper."
-
 - name: "Hot 100 Emotion"
   kind: Demo
   area: music-emotion
@@ -57,6 +46,18 @@
   paper: "khanal2025emotionotes"
   home: 3
   description: "Search 32,000 New York Philharmonic program notes, written between 1842 and 2023, by composer or piece, and see how each note scores for valence, arousal and dominance, and how those scores have shifted across the decades. It explores the EmotioNotes dataset Pratik Khanal built and presented at EvoMUSART 2025."
+
+- name: "Mood Playlist"
+  kind: Demo
+  area: music-emotion
+  url: "https://mood-playlist.streamlit.app/"
+  short: "Build a playlist that moves smoothly from one song's mood to another's, one step at a time, plotted on the valence–arousal map."
+  image: "img/home/featured-mood-playlist.png"
+  alt: "A 15-song playlist path on the valence–arousal map, rising from How Can I Help You Say Goodbye by Patty Loveless to 1963 by Rachael Yamagata, with nine songs labeled"
+  people: ["shaurya-gaur"]
+  paper: "gaur2024generating"
+  home: 1
+  description: "Pick a starting song and a destination song, and the demo builds a playlist that moves smoothly from one mood to the other, one step at a time across the valence–arousal map. It runs the k-nearest-neighbor playlist algorithm Shaurya Gaur developed from an NCUR project into an Honors thesis and an EvoMUSART paper."
 
 - name: "Sung Vowel Explorer"
   kind: Demo
@@ -88,25 +89,25 @@
   people: ["donnelly"]
   paper: "donnelly2022concatenative"
 
-- name: "Evolving Harmony"
-  kind: Demo
-  area: musical-structure
-  url: "https://evolving-harmony.streamlit.app/"
-  short: "Watch a genetic algorithm grow four-part harmony from a single chord, generation by generation, then hear the result and every music-theory rule it breaks."
-  image: "img/explore/evolving-harmony.png"
-  alt: "Evolving Harmony: the best four-part piece after 40 generations, a soprano, alto, tenor and bass score with fitness 4.447 of 5, 4.5 bars and 70 notes"
-  people: ["donnelly"]
-  paper: "donnelly2011evolving"
-
 - name: "River Forecast"
   kind: Demo
   area: applied-sensing
   url: "https://river-forecast.streamlit.app/"
-  short: "Where will the river be tomorrow? Live flow forecasts for rivers across Oregon, built from the weather in every corner of each catchment."
+  short: "Where will the river be tomorrow? Live flow forecasts for Oregon rivers, built from the weather across each catchment."
   image: "img/explore/river-forecast.png"
   alt: "A drawn river-flow chart: observed flow in light blue up to now, then the forecast in gold with a shaded band that widens further ahead"
   people: ["orion-junkins"]
   paper: "donnelly2022short"
+
+- name: "Evolving Harmony"
+  kind: Demo
+  area: musical-structure
+  url: "https://evolving-harmony.streamlit.app/"
+  short: "Watch a genetic algorithm grow four-part harmony from a single chord, then hear it and see every rule it breaks."
+  image: "img/explore/evolving-harmony.png"
+  alt: "Evolving Harmony: the best four-part piece after 40 generations, a soprano, alto, tenor and bass score with fitness 4.447 of 5, 4.5 bars and 70 notes"
+  people: ["donnelly"]
+  paper: "donnelly2011evolving"
 
 # ---------- Curiosities ----------
 - name: "Beethoven's Ears"
