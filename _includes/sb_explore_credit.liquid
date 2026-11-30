@@ -12,6 +12,6 @@
   {%- endfor -%}
   {%- assign has_ref = false -%}{%- if cite -%}{%- assign has_ref = true -%}{%- elsif r.project -%}{%- assign has_ref = true -%}{%- endif -%}
   {%- if r.people.size > 0 and has_ref -%}<span class="sb-sep">•</span>{%- endif -%}
-  {%- if cite -%}Cite: <a href="{{ cite.page | relative_url }}#{{ r.paper }}">{{ cite.label }}</a>
-  {%- elsif r.project -%}{%- assign pr = site.data.projects | where: "id", r.project | first -%}{%- if pr -%}{%- assign pp = site.data.people | where: "id", pr.people[0] | first -%}Project: <a href="{{ '/projects/' | relative_url }}#{{ r.project }}">{% if pp %}{{ pp.name | split: ' ' | last }} {% endif %}{{ pr.year }}</a>{%- endif -%}{%- endif -%}
+  <span class="sb-x-ref">{%- if cite -%}Cite: <a href="{{ cite.page | relative_url }}#{{ r.paper }}">{{ cite.label }}</a>
+  {%- elsif r.project -%}{%- assign pr = site.data.projects | where: "id", r.project | first -%}{%- if pr -%}{%- assign pp = site.data.people | where: "id", pr.people[0] | first -%}Project: <a href="{{ '/projects/' | relative_url }}#{{ r.project }}">{% if pp %}{{ pp.name | split: ' ' | last }} {% endif %}{{ pr.year }}</a>{%- endif -%}{%- endif -%}</span>
 </span>

@@ -103,7 +103,7 @@
   kind: Demo
   area: musical-structure
   url: "https://evolving-harmony.streamlit.app/"
-  short: "Watch a genetic algorithm grow four-part harmony from a single chord, then hear it and see every rule it breaks."
+  short: "Watch a genetic algorithm grow four-part harmony from a single chord, generation by generation, then hear every rule it breaks."
   image: "img/explore/evolving-harmony.png"
   alt: "Evolving Harmony: the best four-part piece after 40 generations, a soprano, alto, tenor and bass score with fitness 4.447 of 5, 4.5 bars and 70 notes"
   people: ["donnelly"]

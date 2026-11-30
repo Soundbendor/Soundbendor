@@ -2617,8 +2617,8 @@ $sb-star-canvas: #003b5c;
 }
 .sb-x-demo-body {
   display: grid;
+  grid-template-rows: auto auto 1fr auto;
   gap: 0.35rem;
-  align-content: start;
   padding: 0.75rem 1rem 0.9rem;
 
   p { text-wrap: pretty; }
@@ -2640,6 +2640,11 @@ $sb-star-canvas: #003b5c;
   font-size: 0.8rem;
 }
 .sb-x-meta { color: var(--global-text-color-light); }
+/* Demo cards: the citation always takes its own line, so every card's footer is two lines; button + footer sit at the bottom */
+.sb-x-demo .sb-x-meta { flex-basis: 100%; }
+.sb-x-demo .sb-x-meta .sb-sep { display: none; }
+.sb-x-demo .sb-x-ref { display: block; }
+.sb-x-demo-body .sb-x-foot { align-self: end; }
 .sb-x-meta a { color: #{$beaver-orange}; }
 .post .sb-x-also,
 .sb-x-also {
