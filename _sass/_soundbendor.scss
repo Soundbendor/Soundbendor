@@ -2644,6 +2644,7 @@ $sb-star-canvas: #003b5c;
 .sb-x-demo .sb-x-meta { flex-basis: 100%; }
 .sb-x-demo .sb-x-meta .sb-sep { display: none; }
 .sb-x-demo .sb-x-ref { display: block; }
+.sb-x-demo .sb-x-meta { order: 2; }   /* the "Also a dataset" badge sits beside the button, not on a third line */
 .sb-x-demo-body .sb-x-foot { align-self: end; }
 .sb-x-meta a { color: #{$beaver-orange}; }
 .post .sb-x-also,
