@@ -2820,3 +2820,76 @@ html[data-theme="dark"] {
   b + a, a + b { margin-left: 0; }
   .sb-sep { margin: 0 0.5rem; }
 }
+
+/* ---------- Direct links to entries (2026-11-30) ----------
+   Copy-link icon after publication/thesis titles and project-card titles (assets/js/sb-anchor.js),
+   and the landing spot when a URL ends in #<bibkey> or #<project-id>. */
+.sb-anchor {
+  position: relative;
+  display: inline-block;
+  margin-left: 0.4em;
+  font-size: 0.72em;
+  font-weight: 400;
+  color: var(--global-text-color-light);
+  opacity: 0;
+  text-decoration: none;
+  vertical-align: 0.08em;
+  transition: opacity 0.15s;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--global-theme-color);
+    text-decoration: none;
+  }
+
+  &.sb-copied {
+    opacity: 1;
+    color: var(--global-theme-color);
+  }
+
+  &.sb-copied::after {
+    content: "Link copied";
+    position: absolute;
+    left: 50%;
+    bottom: 135%;
+    transform: translateX(-50%);
+    padding: 0.2rem 0.5rem;
+    border-radius: 0.3rem;
+    background: var(--global-theme-color);
+    color: #fff;
+    font: 600 0.75rem/1.2 "Open Sans", sans-serif;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+}
+
+.publications ol.bibliography li .row:hover .sb-anchor,
+.sb-project:hover .sb-anchor,
+.sb-anchor:focus-visible,
+.sb-entry:target .sb-anchor,
+.sb-project:target .sb-anchor {
+  opacity: 1;
+}
+
+// touch screens have no hover: keep the icon faintly visible
+@media (hover: none) {
+  .sb-anchor { opacity: 0.55; }
+}
+
+.sb-entry {
+  scroll-margin-top: 90px;
+
+  &:target {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 6px;
+    border-radius: 0.4rem;
+  }
+}
+
+.sb-project {
+  scroll-margin-top: 90px;
+
+  &:target {
+    box-shadow: 0 0 0 2px var(--global-theme-color);
+  }
+}

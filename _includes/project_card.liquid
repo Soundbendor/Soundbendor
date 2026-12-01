@@ -8,7 +8,7 @@
   {%- endif -%}
   <div class="sb-project-body">
     <div class="sb-meta">{{ pr.year }}{% if pr.type and pr.type != "" %}<span class="sb-sep">•</span><a class="sb-program" href="#program-{{ pr.type | slugify }}" title="What is {{ pr.type }}?">{{ pr.type }}</a>{% endif %}</div>
-    <h3 class="sb-project-title">{{ pr.title }}</h3>
+    <h3 class="sb-project-title">{{ pr.title }}<a class="sb-anchor" href="#{{ pr.id }}" title="Copy link to this project" aria-label="Copy link to this project"><i class="fa-solid fa-link" aria-hidden="true"></i></a></h3>
     <div class="sb-team">
       {%- if pr.team and pr.team != "" -%}{{ pr.team }}{% if pr.people.size > 0 %}: {% endif %}{%- endif -%}
       {%- for pid in pr.people -%}
