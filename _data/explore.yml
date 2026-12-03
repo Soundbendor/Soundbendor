@@ -1,6 +1,9 @@
 # Everything on the Explore page (/explore/), and the source of the Home carousels and the Research page's
 # "Try it / Data" lines. One entry per item; list order = order within each section on the Explore page.
-# Demos: newest associated paper (or project) first (Patrick, 2026-11-29); keep `short` to about 115-130 characters so cards match.
+# ORDER (site-wide rule, Patrick 2026-12-03): Demos, Datasets and Code are newest first by the date of the associated
+#   artifact (the `paper`, else the `project`'s year); within a year, follow the order on /publications/ (newest month first).
+#   Curiosities are the exception: no artifact, so a manual order with the most important or high-value first.
+# Demos: keep `short` to about 115-130 characters so cards match.
 # Only public, verified links. No repo links for Streamlit demos (Patrick, 2026-11-25): repos only for datasets and code.
 #
 #   name     item name                       kind   Demo | Curiosity | Dataset | Code
@@ -69,16 +72,6 @@
   people: ["parker-carlson"]
   paper: "carlson2024sung"
 
-- name: "Voice Vote"
-  kind: Demo
-  area: voice-speech
-  url: "https://voice-vote.streamlit.app/"
-  short: "Mix single yes and no voices into a crowd, see whether a model can hear how the crowd voted, and add your own voice to the mix."
-  image: "img/explore/voice-vote.png"
-  alt: "Voice Vote: sliders for a crowd of 7 people with 4 saying yes, and a meter showing the true share of yes votes, 57 percent, next to the model's estimate, 61 percent"
-  people: ["alex-prestwich"]
-  paper: "donnelly2022identifying"
-
 - name: "Speak PIE"
   kind: Demo
   area: voice-speech
@@ -98,6 +91,16 @@
   alt: "A drawn river-flow chart: observed flow in light blue up to now, then the forecast in gold with a shaded band that widens further ahead"
   people: ["orion-junkins"]
   paper: "donnelly2022short"
+
+- name: "Voice Vote"
+  kind: Demo
+  area: voice-speech
+  url: "https://voice-vote.streamlit.app/"
+  short: "Mix single yes and no voices into a crowd, see whether a model can hear how the crowd voted, and add your own voice to the mix."
+  image: "img/explore/voice-vote.png"
+  alt: "Voice Vote: sliders for a crowd of 7 people with 4 saying yes, and a meter showing the true share of yes votes, 57 percent, next to the model's estimate, 61 percent"
+  people: ["alex-prestwich"]
+  paper: "donnelly2022identifying"
 
 - name: "Evolving Harmony"
   kind: Demo
@@ -194,16 +197,17 @@
   icon: "headphones"
 
 # ---------- Datasets ----------
-- name: "EmotioNotes"
+- name: "LLM-MER-VA 23k"
   kind: Dataset
   area: music-emotion
-  url: "https://github.com/Soundbendor/program_notes_data"
+  url: "https://github.com/Soundbendor/llm-mer-va"
   host: GitHub
-  short: "Historical New York Philharmonic concert program notes from the 1840s on, with performance metadata and estimated valence, arousal and dominance scores, for music emotion recognition and cultural musicology."
-  paper: "khanal2025emotionotes"
+  short: "Valence and arousal labels from GPT-4o-mini for 22,968 songs from five music emotion datasets (AMG1608, DEAM, DEAP, Deezer, PMEmo), each labeled three ways (numbers, five words, a paragraph) and set beside the songs' human labels."
+  paper: "aamir2026addressing"
   facts:
-    Contents: "about 32,000 program notes, 1842–2023"
-    Labels: "valence, arousal, dominance (estimated)"
+    Contents: "22,968 songs, 68,904 labelings"
+    Labels: "valence, arousal (GPT-4o-mini and human)"
+    License: "CC BY-NC 4.0 (data), MIT (code)"
 
 - name: "SynTheory+"
   kind: Dataset
@@ -217,18 +221,6 @@
     Format: "WAV"
     License: "MIT"
 
-- name: "LLM-MER-VA 23k"
-  kind: Dataset
-  area: music-emotion
-  url: "https://github.com/Soundbendor/llm-mer-va"
-  host: GitHub
-  short: "Valence and arousal labels from GPT-4o-mini for 22,968 songs from five music emotion datasets (AMG1608, DEAM, DEAP, Deezer, PMEmo), each labeled three ways (numbers, five words, a paragraph) and set beside the songs' human labels."
-  paper: "aamir2026addressing"
-  facts:
-    Contents: "22,968 songs, 68,904 labelings"
-    Labels: "valence, arousal (GPT-4o-mini and human)"
-    License: "CC BY-NC 4.0 (data), MIT (code)"
-
 - name: "LLM-Hot100-VA 32k"
   kind: Dataset
   area: music-emotion
@@ -241,6 +233,17 @@
     Contents: "31,606 songs, 126,424 labelings"
     Labels: "valence, arousal (GPT-4o-mini); dominance for lexicon scores"
     License: "CC BY-NC 4.0 (data), MIT (code)"
+
+- name: "EmotioNotes"
+  kind: Dataset
+  area: music-emotion
+  url: "https://github.com/Soundbendor/program_notes_data"
+  host: GitHub
+  short: "Historical New York Philharmonic concert program notes from the 1840s on, with performance metadata and estimated valence, arousal and dominance scores, for music emotion recognition and cultural musicology."
+  paper: "khanal2025emotionotes"
+  facts:
+    Contents: "about 32,000 program notes, 1842–2023"
+    Labels: "valence, arousal, dominance (estimated)"
 
 # ---------- Code ----------
 # (none yet: the Code section and its jump link appear with the first entry)
