@@ -106,7 +106,19 @@ nav_order: 1
 <div class="sb-x-head"><h2 id="code-title">Code</h2><p>Tools and libraries from the lab that you can use in your own work.</p></div>
 <ul class="sb-x-code">
 {%- for r in x_code %}
-  <li id="code-{{ r.name | slugify }}"><i class="fa-brands fa-github" aria-hidden="true"></i><div><a href="{{ r.url }}"><strong>{{ r.name }}</strong></a><span>{{ r.short }}</span>{% include sb_explore_credit.liquid r=r %}</div>{% if r.language %}<span class="sb-x-lang">{{ r.language }}</span>{% endif %}</li>
+  {%- assign repo = r.url | remove: "https://github.com/" %}
+  <li class="sb-x-code-item" id="code-{{ r.name | slugify }}">
+    <div class="sb-x-code-top">
+      <a class="sb-x-repo" href="{{ r.url }}"><i class="fa-brands fa-github" aria-hidden="true"></i>{{ repo }}</a>
+      {%- if r.language %}<span class="sb-x-lang sb-x-lang-{{ r.language | slugify }}">{{ r.language }}</span>{% endif %}
+    </div>
+    <h3>{{ r.name }}</h3>
+    <p>{{ r.short }}</p>
+    <div class="sb-x-foot">
+      <a class="sb-btn sb-x-btn-code" href="{{ r.url }}">View the code <i class="fa-solid fa-arrow-right"></i></a>
+      {% include sb_explore_credit.liquid r=r %}
+    </div>
+  </li>
 {%- endfor %}
 </ul>
 </section>
