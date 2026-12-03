@@ -27,13 +27,13 @@
   kind: Demo
   area: music-emotion
   url: "https://hot100-emotion.streamlit.app/"
-  short: "See how GPT-4o-mini rated the mood of 31,596 Billboard Hot 100 songs (1958–2024), and how its ratings compare with human listeners'."
+  short: "See how GPT-4o-mini rated the mood of 31,606 Billboard Hot 100 songs (1958–2024), and how its ratings compare with human listeners'."
   image: "img/home/featured-hot100-emotion.png"
-  alt: "The Hot 100 Emotion Explorer: counts of 31,596 songs rated over chart years 1958–2024, and line charts of the yearly mean valence, falling from about 0.65 to 0.61, and arousal, rising from about 0.52 to 0.63"
+  alt: "The Hot 100 Emotion Explorer: counts of 31,606 songs rated over chart years 1958–2024, and line charts of the yearly mean valence, falling from about 0.65 to 0.61, and arousal, rising from about 0.52 to 0.63"
   people: ["isaac-brickner"]
   project: "2025-llm-emotion-prediction"
   home: 2
-  description: "Can a language model tell how a song feels? Browse how GPT-4o-mini rated the mood of 31,596 Billboard Hot 100 songs from 1958 to 2024, follow the charts' valence and arousal year by year, look up any song, and see how its ratings compare with human listeners'. It grew out of Isaac Brickner's Cascades Research Fellowship project."
+  description: "Can a language model tell how a song feels? Browse how GPT-4o-mini rated the mood of 31,606 Billboard Hot 100 songs from 1958 to 2024, follow the charts' valence and arousal year by year, look up any song, and see how its ratings compare with human listeners'. It grew out of Isaac Brickner's Cascades Research Fellowship project."
 
 - name: "EmotioNotes"
   kind: Demo
@@ -216,6 +216,31 @@
     Concepts: "5 music-theory concepts"
     Format: "WAV"
     License: "MIT"
+
+- name: "LLM-MER-VA 23k"
+  kind: Dataset
+  area: music-emotion
+  url: "https://github.com/Soundbendor/llm-mer-va"
+  host: GitHub
+  short: "Valence and arousal labels from GPT-4o-mini for 22,968 songs from five music emotion datasets (AMG1608, DEAM, DEAP, Deezer, PMEmo), each labeled three ways (numbers, five words, a paragraph) and set beside the songs' human labels."
+  paper: "aamir2026addressing"
+  facts:
+    Contents: "22,968 songs, 68,904 labelings"
+    Labels: "valence, arousal (GPT-4o-mini and human)"
+    License: "CC BY-NC 4.0 (data), MIT (code)"
+
+- name: "LLM-Hot100-VA 32k"
+  kind: Dataset
+  area: music-emotion
+  url: "https://github.com/Soundbendor/llm-hot100-va"
+  host: GitHub
+  short: "Valence and arousal labels from GPT-4o-mini for 31,606 Billboard Hot 100 songs (1958–2024), each labeled three ways (numbers, five words, a paragraph) from title and artist only, with the model's text and per-song chart facts."
+  people: ["isaac-brickner"]
+  project: "2025-llm-emotion-prediction"
+  facts:
+    Contents: "31,606 songs, 126,424 labelings"
+    Labels: "valence, arousal (GPT-4o-mini); dominance for lexicon scores"
+    License: "CC BY-NC 4.0 (data), MIT (code)"
 
 # ---------- Code ----------
 # (none yet: the Code section and its jump link appear with the first entry)

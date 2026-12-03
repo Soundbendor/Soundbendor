@@ -8,6 +8,7 @@
 #   video     YouTube video ID (video2: optional second talk)              slides, poster, poster2  paths under assets/pdf/
 #   image     card image under assets/img/ (else the video thumbnail)
 #   demo      optional link to a live demo (shown as a Demo button)
+#   data      optional link to a released dataset (shown as a Data button)
 #   related   bib keys of later papers or theses
 
 - id: "2026-aura-capstone"
@@ -62,13 +63,14 @@
   type: "CRF"
   people: ["isaac-brickner"]
   tags: ["Music Emotion", "Language Models"]
-  summary: "Can ChatGPT judge how a song feels? GPT-4o-mini rated the valence and arousal of Billboard Top 100 songs since 1958 using three prompt styles: a direct number, five descriptive words and a paragraph. Against four human-annotated datasets, agreement was best with AMG1608, though still only moderate."
+  summary: "Can ChatGPT judge how a song feels? GPT-4o-mini rated the valence and arousal of Billboard Hot 100 songs since 1958 using three prompt styles: a direct number, five descriptive words and a paragraph. Against four human-annotated datasets, agreement was best with AMG1608, though still only moderate."
   video: "VKpTv3OJy1Y"
   slides: "projects/2025-llm-emotion-prediction-slides.pdf"
   poster: "projects/2025-llm-emotion-prediction-poster.pdf"
   image: ""
   website: ""
   demo: "https://hot100-emotion.streamlit.app/"
+  data: "https://github.com/Soundbendor/llm-hot100-va"
   code: ""
   related: []
 
