@@ -102,6 +102,16 @@
   people: ["alex-prestwich"]
   paper: "donnelly2022identifying"
 
+- name: "Hear the Vitals"
+  kind: Demo
+  area: sound-perception
+  url: "https://hear-the-vitals.streamlit.app/"
+  short: "Hear a patient's oxygen without looking: each heartbeat is a beep, its pitch tracks blood oxygen and its timbre blood pressure."
+  image: "img/explore/hear-the-vitals.png"
+  alt: "Hear the Vitals: five patients to pick (Healthy, Low oxygen, Low pressure, High pressure, Irregular) and sliders set to pulse 72, blood pressure (MAP) 88, oxygen 98 percent and breathing 14, above the bedside monitor"
+  people: ["chitali-buge"]
+  project: "2020-sonifying-vital-sign-monitor-audio"
+
 - name: "Evolving Harmony"
   kind: Demo
   area: musical-structure

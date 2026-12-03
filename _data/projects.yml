@@ -738,5 +738,6 @@
   poster: ""
   image: "projects/2020-sonifying-vital-sign-monitor-audio.png"
   website: ""
+  demo: "https://hear-the-vitals.streamlit.app/"
   code: ""
   related: []
