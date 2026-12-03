@@ -42,7 +42,7 @@ nav_order: 0
       <div class="sb-rarea-try">
         {%- if a_try.size > 0 -%}<b>Try it</b>{%- for r in a_try -%}<a href="{{ '/explore/' | relative_url }}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
         {%- if a_try.size > 0 and a_data.size > 0 -%}<span class="sb-sep"></span>{%- endif -%}
-        {%- if a_data.size > 0 -%}<b>Data</b>{%- for r in a_data -%}<a href="{{ '/explore/' | relative_url }}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
+        {%- if a_data.size > 0 -%}{%- assign n_ds = a_data | where: "kind", "Dataset" -%}{%- assign n_cd = a_data | where: "kind", "Code" -%}<b>{% if n_cd.size == 0 %}Data{% elsif n_ds.size == 0 %}Code{% else %}Data and code{% endif %}</b>{%- for r in a_data -%}<a href="{{ '/explore/' | relative_url }}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
       </div>
       {%- endif -%}
     </div>
