@@ -37,8 +37,8 @@ nav_order: 0
       </div>
       {%- assign a_items = site.data.explore | where: "area", a.id -%}
       {%- assign a_try = "" | split: "" -%}{%- assign a_data = "" | split: "" -%}
-      {%- for r in a_items -%}{%- if r.kind == "Demo" or r.kind == "Curiosity" -%}{%- assign a_try = a_try | push: r -%}{%- elsif r.kind == "Dataset" or r.kind == "Code" -%}{%- assign a_data = a_data | push: r -%}{%- endif -%}{%- endfor -%}
-      {%- if a_items.size > 0 -%}
+      {%- for r in a_items -%}{%- if r.soon -%}{%- continue -%}{%- endif -%}{%- if r.kind == "Demo" or r.kind == "Curiosity" -%}{%- assign a_try = a_try | push: r -%}{%- elsif r.kind == "Dataset" or r.kind == "Code" -%}{%- assign a_data = a_data | push: r -%}{%- endif -%}{%- endfor -%}
+      {%- if a_try.size > 0 or a_data.size > 0 -%}
       <div class="sb-rarea-try">
         {%- if a_try.size > 0 -%}<b>Try it</b>{%- for r in a_try -%}<a href="{{ '/explore/' | relative_url }}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
         {%- if a_try.size > 0 and a_data.size > 0 -%}<span class="sb-sep"></span>{%- endif -%}

@@ -207,6 +207,85 @@
   button: "Test your ears"
   icon: "headphones"
 
+# Coming soon (2026-12-03): apps being built. Drop `soon` (and check `url`) when each launches; keep the order unless Patrick
+# reorders. Tiles alternate dark and light grounds.
+- name: "What Makes a Violin a Violin?"
+  kind: Curiosity
+  area: sound-perception
+  url: "https://what-makes-a-violin.streamlit.app/"
+  question: "What makes a violin a violin?"
+  text: "Play the same note at the same loudness on a violin and a flute, and you still know which is which. Find out what your ear is listening to."
+  image: "img/explore/what-makes-a-violin.png"
+  ground: "#7a6855"
+  tint: true
+  alt: "Three Chladni figures: sand gathered along the still lines of vibrating square plates, in swirls, crosses and loops"
+  credit: "Picture: Chladni figures"
+  button: "Listen"
+  icon: "headphones"
+  soon: true
+
+- name: "Mic or Machine?"
+  kind: Curiosity
+  area: sound-perception
+  url: "https://mic-or-machine.streamlit.app/"
+  question: "Can you tell a real sound from a generated one?"
+  text: "Half of these sounds never happened. Decide which were recorded and which a computer made, then see what gave each one away."
+  image: "img/explore/mic-or-machine.png"
+  ground: "#b8dde1"
+  tint: true
+  light: true
+  alt: "A sound wave drawn smooth on the left and in coarse steps on the right, split by a thin line"
+  credit: "Picture: one wave, two ways"
+  button: "Play"
+  icon: "microphone"
+  soon: true
+
+- name: "Out of Tune?"
+  kind: Curiosity
+  area: sound-perception
+  url: "https://out-of-tune.streamlit.app/"
+  question: "Why can't a piano be in tune?"
+  text: "Twelve perfect fifths should bring you back where you started. They don't, and every piano is a compromise because of it."
+  image: "img/explore/out-of-tune.png"
+  ground: "#003b5c"
+  tint: true
+  alt: "Twelve pure fifths drawn as a star inside a circle between two keyboards; the last fifth, in orange, overshoots the starting point"
+  credit: "Picture: twelve fifths and the Pythagorean comma (drawn 3x larger)"
+  button: "Listen"
+  icon: "headphones"
+  soon: true
+
+- name: "Does Your Language Sing?"
+  kind: Curiosity
+  area: voice-speech
+  url: "https://language-sing.streamlit.app/"
+  question: "Does your language sing?"
+  text: "Say \u201cma\u201d four ways in Mandarin and you have said four different words. Hear the melody and rhythm hidden in everyday speech."
+  image: "img/explore/language-sing.png"
+  ground: "#ffb500"
+  tint: true
+  light: true
+  alt: "The four Mandarin tones of the syllable ma drawn as pitch curves: level, rising, dipping and falling"
+  credit: "Picture: the four tones of Mandarin \u201cma\u201d"
+  button: "Listen"
+  icon: "comment"
+  soon: true
+
+- name: "Music by Numbers"
+  kind: Curiosity
+  area: musical-structure
+  url: "https://music-by-numbers.streamlit.app/"
+  question: "Can numbers write music?"
+  text: "A rule from Euclid gives you the tresillo, and two dice give you a minuet. Run the rules, hear the music, then find where they break."
+  image: "img/explore/music-by-numbers.png"
+  ground: "#0d5257"
+  tint: true
+  alt: "Three rhythm wheels: 3 beats spread over 8, 5 over 8 and 7 over 16, each joined into a polygon"
+  credit: "Picture: Euclidean rhythms"
+  button: "Play"
+  icon: "dice"
+  soon: true
+
 # ---------- Datasets ----------
 - name: "LLM-MER-VA 23k"
   kind: Dataset
