@@ -2,6 +2,7 @@
 # "Try it / Data" lines. One entry per item; list order = order within each section on the Explore page.
 # ORDER (site-wide rule, Patrick 2026-12-03): Demos, Datasets and Code are newest first by the date of the associated
 #   artifact (the `paper`, else the `project`'s year); within a year, follow the order on /publications/ (newest month first).
+#   Items from the same month may swap so that neighboring cards don't look alike (Voice Vote before River Forecast, both Sep 2022).
 #   Curiosities are the exception: no artifact, so a manual order with the most important or high-value first.
 # Demos: keep `short` to about 115-130 characters so cards match.
 # Only public, verified links. No repo links for Streamlit demos (Patrick, 2026-11-25): repos only for datasets and code.
@@ -82,16 +83,6 @@
   people: ["donnelly"]
   paper: "donnelly2022concatenative"
 
-- name: "River Forecast"
-  kind: Demo
-  area: applied-sensing
-  url: "https://river-forecast.streamlit.app/"
-  short: "Where will the river be tomorrow? Live flow forecasts for Oregon rivers, built from the weather across each catchment."
-  image: "img/explore/river-forecast.png"
-  alt: "A drawn river-flow chart: observed flow in light blue up to now, then the forecast in gold with a shaded band that widens further ahead"
-  people: ["orion-junkins"]
-  paper: "donnelly2022short"
-
 - name: "Voice Vote"
   kind: Demo
   area: voice-speech
@@ -101,6 +92,16 @@
   alt: "Voice Vote: sliders for a crowd of 7 people with 4 saying yes, and a meter showing the true share of yes votes, 57 percent, next to the model's estimate, 61 percent"
   people: ["alex-prestwich"]
   paper: "donnelly2022identifying"
+
+- name: "River Forecast"
+  kind: Demo
+  area: applied-sensing
+  url: "https://river-forecast.streamlit.app/"
+  short: "Where will the river be tomorrow? Live flow forecasts for Oregon rivers, built from the weather across each catchment."
+  image: "img/explore/river-forecast.png"
+  alt: "A drawn river-flow chart: observed flow in light blue up to now, then the forecast in gold with a shaded band that widens further ahead"
+  people: ["orion-junkins"]
+  paper: "donnelly2022short"
 
 - name: "Hear the Vitals"
   kind: Demo
