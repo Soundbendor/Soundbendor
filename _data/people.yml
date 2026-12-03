@@ -188,9 +188,9 @@
     scholar: ""
   now: ""
 
-- id: "dylan-deforrest"
-  name: "Dylan DeForrest"
-  photo: "dylan-deforrest.jpg"
+- id: "dylan-de-forrest"
+  name: "Dylan De Forrest"
+  photo: "dylan-de-forrest.jpg"
   status: "current"
   level: "bs"
   program: "B.S., Computer Science"
@@ -204,7 +204,7 @@
   papers: []
   projects: ["2026-aura-capstone"]
   links:
-    linkedin: ""
+    linkedin: "https://www.linkedin.com/in/dylan-de-forrest-05a396333/"
     github: ""
     website: ""
     scholar: ""
@@ -298,9 +298,9 @@
     scholar: ""
   now: ""
 
-- id: "hunter-scholtz"
-  name: "Hunter Scholtz"
-  photo: "hunter-scholtz.jpg"
+- id: "hunter-scholz"
+  name: "Hunter Scholz"
+  photo: "hunter-scholz.jpg"
   status: "current"
   level: "bs"
   program: "B.S., Computer Science"

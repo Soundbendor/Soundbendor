@@ -16,7 +16,7 @@
   year: 2027
   type: "Capstone"
   status: "In progress"
-  people: ["madison-neiswonger", "dylan-deforrest", "hunter-scholtz"]
+  people: ["madison-neiswonger", "dylan-de-forrest", "hunter-scholz"]
   tags: ["Audio Tagging", "Datasets", "Interfaces"]
   video: ""
   summary: "AURA (Audio Understanding and Research Annotation) is a web tool for crowdsourcing labels for audio datasets. Participants play sounds and label them in eight modes, from Best Match to a two-dimensional emotion grid and labels over time; researchers manage studies, upload audio, build label sets, view analytics and download data."
