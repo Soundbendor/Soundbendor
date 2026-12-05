@@ -1,4 +1,4 @@
-# Everything on the Explore page (/explore/), and the source of the Home carousels and the Research page's
+# Everything on the Explore (/explore/: Curiosities) and Data (/data/: Demos, Datasets, Code) pages, and the source of the Home carousels and the Research page's
 # "Try it / Data" lines. One entry per item; list order = order within each section on the Explore page.
 # ORDER (site-wide rule, Patrick 2026-12-03): Demos, Datasets and Code are newest first by the date of the associated
 #   artifact (the `paper`, else the `project`'s year); within a year, follow the order on /publications/ (newest month first).
@@ -15,6 +15,7 @@
 #   home     position in a Home carousel (Demo -> Featured Demo, Curiosity -> Just for fun); leave out to keep it off Home
 #   description  the longer Home Featured Demo text, 55-65 words (the tallest card sets the height of all of them)
 # Curiosity only:
+#   topic    filter chip on /explore/: hearing | instruments | tuning | language | feeling
 #   question the headline                    text  one or two sentences
 #   tint     true shades the text area in the ground color (a full-tile drawing on a colored ground)
 #   ground   tile color behind a band or tint (match the drawing's ground);  light  true = dark text, for a light ground
@@ -126,6 +127,7 @@
 # ---------- Curiosities ----------
 - name: "Beethoven's Ears"
   kind: Curiosity
+  topic: hearing
   area: sound-perception
   url: "https://beethovens-ears.streamlit.app/"
   shortlink: "/beethoven/"
@@ -140,6 +142,7 @@
 
 - name: "Seeing Music"
   kind: Curiosity
+  topic: feeling
   area: sound-perception
   url: "https://seeing-music.streamlit.app/"
   question: "What color is a C major chord?"
@@ -151,6 +154,7 @@
 
 - name: "Sine by Sine"
   kind: Curiosity
+  topic: instruments
   area: sound-perception
   url: "https://sine-by-sine.streamlit.app/"
   question: "What is a sound made of?"
@@ -165,6 +169,7 @@
 
 - name: "The Endless Staircase"
   kind: Curiosity
+  topic: hearing
   area: sound-perception
   url: "https://endless-staircase.streamlit.app/"
   question: "Can a sound keep rising forever?"
@@ -179,6 +184,7 @@
 
 - name: "How Does Music Make You Feel?"
   kind: Curiosity
+  topic: feeling
   area: music-emotion
   url: "https://feel-the-music.streamlit.app/"
   question: "How does music make you feel?"
@@ -194,6 +200,7 @@
 
 - name: "Trust Your Ears?"
   kind: Curiosity
+  topic: hearing
   area: sound-perception
   url: "https://trust-your-ears.streamlit.app/"
   question: "Which notes belong together?"
@@ -211,6 +218,7 @@
 # reorders. Tiles alternate dark and light grounds.
 - name: "What Makes a Violin a Violin?"
   kind: Curiosity
+  topic: instruments
   area: sound-perception
   url: "https://what-makes-a-violin.streamlit.app/"
   question: "What makes a violin a violin?"
@@ -226,6 +234,7 @@
 
 - name: "Mic or Machine?"
   kind: Curiosity
+  topic: hearing
   area: sound-perception
   url: "https://mic-or-machine.streamlit.app/"
   question: "Can you tell a real sound from a generated one?"
@@ -242,6 +251,7 @@
 
 - name: "Out of Tune?"
   kind: Curiosity
+  topic: tuning
   area: sound-perception
   url: "https://out-of-tune.streamlit.app/"
   question: "Why can't a piano be in tune?"
@@ -257,6 +267,7 @@
 
 - name: "Does Your Language Sing?"
   kind: Curiosity
+  topic: language
   area: voice-speech
   url: "https://language-sing.streamlit.app/"
   question: "Does your language sing?"
@@ -273,6 +284,7 @@
 
 - name: "Music by Numbers"
   kind: Curiosity
+  topic: tuning
   area: musical-structure
   url: "https://music-by-numbers.streamlit.app/"
   question: "Can numbers write music?"
