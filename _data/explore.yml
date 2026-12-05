@@ -109,7 +109,7 @@
   url: "https://hear-the-vitals.streamlit.app/"
   short: "Hear a patient's oxygen without looking: each heartbeat is a beep, its pitch tracks blood oxygen and its timbre blood pressure."
   image: "img/explore/hear-the-vitals.png"
-  alt: "Hear the Vitals: five patients to pick (Healthy, Low oxygen, Low pressure, High pressure, Irregular) and sliders set to pulse 72, blood pressure (MAP) 88, oxygen 98 percent and breathing 14, above the bedside monitor"
+  alt: "Hear the Vitals: the bedside monitor playing the Low oxygen patient, with pulse 96, oxygen 87 percent, blood pressure 114/72 and breathing 24 traced live, and the sound described below it"
   people: ["chitali-buge"]
   project: "2020-sonifying-vital-sign-monitor-audio"
 
