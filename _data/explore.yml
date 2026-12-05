@@ -282,7 +282,7 @@
   area: voice-speech
   url: "https://language-sing.streamlit.app/"
   question: "Does your language sing?"
-  text: "Say \u201cma\u201d four ways in Mandarin and you have said four different words. Hear the melody and rhythm hidden in everyday speech."
+  text: "Six questions about the music hidden in speech: tones, pitch accent, rhythm and the speech-to-song illusion, with real voices from around the world."
   image: "img/explore/language-sing.png"
   ground: "#ffb500"
   tint: true
@@ -291,7 +291,6 @@
   credit: "Picture: the four tones of Mandarin \u201cma\u201d"
   button: "Listen"
   icon: "comment"
-  soon: true
 
 - name: "Music by Numbers"
   kind: Curiosity
