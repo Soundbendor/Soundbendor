@@ -2576,6 +2576,12 @@ $sb-star-canvas: #003b5c;
   gap: 0.4rem;
   margin-bottom: 1rem;
 }
+// Explore page: a divider and room between the topic chips and the tiles, as under the Data page's jump bar
+#curiosities > .sb-x-filter {
+  margin: 0.5rem 0 1.75rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
 .sb-x-chip {
   font: inherit;
   font-size: 0.85rem;
