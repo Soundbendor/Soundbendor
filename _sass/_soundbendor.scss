@@ -2509,7 +2509,7 @@ $sb-star-canvas: #003b5c;
   }
 }
 
-/* ---------- Explore page (/explore/, _pages/explore.html, data _data/explore.yml) ----------
+/* ---------- Explore (/explore/) and Data (/data/) pages ( _pages/explore.html, data _data/explore.yml) ----------
    Four sections, each with its own shape: Demos = 3-across screenshot cards with an area filter,
    Curiosities = 2-across picture tiles led by the question (an odd last tile spans the row),
    Datasets = full-width rows with a fact sheet, Code = compact two-column list. */
@@ -2545,6 +2545,8 @@ $sb-star-canvas: #003b5c;
   .sb-x-jump-data { border-color: #{$sb-stratosphere}; }
   .sb-x-jump-code { border-color: #{$sb-pine-stand}; }
 }
+
+.sb-x-more { text-align: center; margin: 0 0 2rem; }
 
 .sb-x-section {
   margin-bottom: 3rem;
@@ -2697,7 +2699,8 @@ $sb-star-canvas: #003b5c;
     z-index: -1;
     background: linear-gradient(to top, rgba(20, 16, 14, 0.82) 0%, rgba(20, 16, 14, 0.78) 40%, rgba(20, 16, 14, 0.1) 78%);
   }
-  &:last-child:nth-child(odd):not(:first-child) { grid-column: 1 / -1; min-height: 240px; }
+  &[hidden] { display: none; }
+  &.sb-x-wide { grid-column: 1 / -1; min-height: 240px; }
   h3 { margin: 0; color: #ffffff; font-size: 1.5rem; text-wrap: balance; }
   p { margin: 0; color: #ffffff; max-width: 34rem; text-wrap: pretty; }
   .sb-x-kick { color: #{$luminance}; }
@@ -2721,7 +2724,7 @@ $sb-star-canvas: #003b5c;
   .sb-x-soon { color: #{$sb-star-canvas} !important; border-color: #{$sb-star-canvas}; }
 }
 // an odd last tile spans the row: let its text use the width
-.sb-x-cur:last-child:nth-child(odd):not(:first-child) p { max-width: none; }
+.sb-x-cur.sb-x-wide p { max-width: none; }
 .sb-x-cur-body {
   display: grid;
   gap: 0.4rem;

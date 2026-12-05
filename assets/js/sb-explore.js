@@ -1,4 +1,4 @@
-// Explore page (_pages/explore.html): research-area filter for the Demos grid, and the sticky jump bar's offset
+// Explore and Data pages: filter chips (topics, research areas), and the sticky jump bar's offset
 // below the fixed navbar. Without JS every demo shows and the bar sits below the navbar's usual height.
 (function () {
   "use strict";
@@ -11,14 +11,19 @@
     offset();
     window.addEventListener("resize", offset);
 
-    var chips = Array.prototype.slice.call(document.querySelectorAll(".sb-x-chip"));
-    var cards = Array.prototype.slice.call(document.querySelectorAll(".sb-x-demo"));
-    chips.forEach(function (c) {
-      c.addEventListener("click", function () {
-        var area = c.getAttribute("data-area");
-        chips.forEach(function (o) { o.setAttribute("aria-pressed", String(o === c)); });
-        cards.forEach(function (d) { d.hidden = !!area && d.getAttribute("data-area") !== area; });
-      });
+    // each filter bar controls the cards of its own section (Demos on /data/, Curiosities on /explore/)
+    Array.prototype.slice.call(document.querySelectorAll(".sb-x-filter")).forEach(function (group) {
+      var section = group.parentNode;
+      var chips = Array.prototype.slice.call(group.querySelectorAll(".sb-x-chip"));
+      var cards = Array.prototype.slice.call(section.querySelectorAll(".sb-x-demo, .sb-x-cur"));
+      function show(area) {
+        chips.forEach(function (o) { o.setAttribute("aria-pressed", String(o.getAttribute("data-area") === area)); });
+        cards.forEach(function (d) { d.hidden = !!area && d.getAttribute("data-area") !== area; d.classList.remove("sb-x-wide"); });
+        var shown = cards.filter(function (d) { return !d.hidden && d.classList.contains("sb-x-cur"); });
+        if (shown.length % 2) shown[shown.length - 1].classList.add("sb-x-wide");  // no half-empty last row
+      }
+      chips.forEach(function (c) { c.addEventListener("click", function () { show(c.getAttribute("data-area")); }); });
+      show("");
     });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);

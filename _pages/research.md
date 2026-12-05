@@ -40,9 +40,9 @@ nav_order: 0
       {%- for r in a_items -%}{%- if r.soon -%}{%- continue -%}{%- endif -%}{%- if r.kind == "Demo" or r.kind == "Curiosity" -%}{%- assign a_try = a_try | push: r -%}{%- elsif r.kind == "Dataset" or r.kind == "Code" -%}{%- assign a_data = a_data | push: r -%}{%- endif -%}{%- endfor -%}
       {%- if a_try.size > 0 or a_data.size > 0 -%}
       <div class="sb-rarea-try">
-        {%- if a_try.size > 0 -%}<b>Try it</b>{%- for r in a_try -%}<a href="{{ '/explore/' | relative_url }}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
+        {%- if a_try.size > 0 -%}<b>Try it</b>{%- for r in a_try -%}<a href="{% if r.kind == 'Curiosity' %}{{ '/explore/' | relative_url }}{% else %}{{ '/data/' | relative_url }}{% endif %}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
         {%- if a_try.size > 0 and a_data.size > 0 -%}<span class="sb-sep"></span>{%- endif -%}
-        {%- if a_data.size > 0 -%}{%- assign n_ds = a_data | where: "kind", "Dataset" -%}{%- assign n_cd = a_data | where: "kind", "Code" -%}<b>{% if n_cd.size == 0 %}Data{% elsif n_ds.size == 0 %}Code{% else %}Data and code{% endif %}</b>{%- for r in a_data -%}<a href="{{ '/explore/' | relative_url }}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
+        {%- if a_data.size > 0 -%}{%- assign n_ds = a_data | where: "kind", "Dataset" -%}{%- assign n_cd = a_data | where: "kind", "Code" -%}<b>{% if n_cd.size == 0 %}Data{% elsif n_ds.size == 0 %}Code{% else %}Data and code{% endif %}</b>{%- for r in a_data -%}<a href="{% if r.kind == 'Curiosity' %}{{ '/explore/' | relative_url }}{% else %}{{ '/data/' | relative_url }}{% endif %}#{{ r.kind | slugify }}-{{ r.name | slugify }}">{{ r.name }}</a>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}{%- endif -%}
       </div>
       {%- endif -%}
     </div>

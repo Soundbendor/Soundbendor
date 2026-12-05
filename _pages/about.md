@@ -36,7 +36,7 @@ through hands-on projects with students in Corvallis, Bend,&nbsp;&amp;&nbsp;Ecam
 <div class="sb-section-head">
   <h2 id="featured-demo">Featured Demo</h2>
   {% if sb_fds.size > 1 %}{% include sb_carousel_controls.liquid label="featured demo" id="sb-feature-controls" target="sb-feature-track" %}{% endif %}
-  <a class="sb-btn" href="{{ '/explore/' | relative_url }}#demos">All demos <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="sb-btn" href="{{ '/data/' | relative_url }}#demos">All demos <i class="fa-solid fa-arrow-right"></i></a>
 </div>
 
 <div class="sb-carousel sb-carousel-feature" data-interval="10000" data-label="featured demo" data-controls="sb-feature-controls" aria-roledescription="carousel" aria-label="Featured demos">
