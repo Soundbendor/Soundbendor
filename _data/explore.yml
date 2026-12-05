@@ -284,7 +284,6 @@
   credit: "Picture: Euclidean rhythms"
   button: "Play"
   icon: "dice"
-  soon: true
 
 # ---------- Datasets ----------
 - name: "LLM-MER-VA 23k"
