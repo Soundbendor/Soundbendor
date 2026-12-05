@@ -184,7 +184,7 @@
   area: sound-perception
   url: "https://endless-staircase.streamlit.app/"
   question: "Can a sound keep rising forever?"
-  text: "These sounds were built to break the rules of pitch. Decide what you hear, see how the trick works, then try to break it."
+  text: "These sounds were built to break the rules of pitch. Decide what you hear, see how the trick works, and find out whether people from your region hear the tritone paradox go up or down."
   image: "img/explore/endless-staircase.png"
   ground: "#4a773c"
   tint: true
@@ -215,7 +215,7 @@
   area: sound-perception
   url: "https://trust-your-ears.streamlit.app/"
   question: "Which notes belong together?"
-  text: "Two scrambled scales that turn into smooth melodies, a rhythm that splits in two, a tone that carries on through a burst of noise, and speech that turns into song."
+  text: "Two scrambled scales that turn into smooth melodies, a rhythm that splits in two, a tone that carries on through a burst of noise, speech that turns into song, and the point where a rhythm turns into a pitch."
   image: "img/explore/trust-your-ears.png"
   ground: "#c6dae7"
   tint: true
