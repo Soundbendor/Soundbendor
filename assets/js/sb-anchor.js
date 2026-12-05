@@ -5,10 +5,17 @@
 (function () {
   "use strict";
 
+  // Old entry ids after a citekey rename: old -> new (keeps shared links working).
+  var ALIASES = { clark2026exploring: "clark2025exploring" };
+
   function reveal(scroll) {
     var id = decodeURIComponent(window.location.hash.slice(1));
     if (!id) return;
     var t = document.getElementById(id);
+    if (!t && ALIASES[id]) {
+      t = document.getElementById(ALIASES[id]);
+      if (t) { history.replaceState(null, "", "#" + ALIASES[id]); scroll = true; }
+    }
     if (!t) return;
     for (var p = t.parentElement; p; p = p.parentElement) {
       if (p.tagName === "DETAILS" && !p.open && !p.classList.contains("sb-more") && !p.classList.contains("sb-related")) p.open = true;
