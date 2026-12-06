@@ -24,6 +24,7 @@
 #   soon     true shows a "Coming soon" pill instead of the button (the app is a placeholder)
 #   button, icon  button text and Font Awesome name (defaults "Try it", arrow-right);  shortlink  soundbendor.org short link
 # Code only:
+#   version  release shown as a pill (update by hand on a new release);  note  one small line under the description
 #   demo     optional live app: adds a "Try the demo" button beside "View the code"
 # Dataset only:
 #   host     where it lives (GitHub, Hugging Face)
@@ -379,5 +380,7 @@
   url: "https://github.com/Soundbendor/musicai"
   demo: "https://bach-toys.streamlit.app/"
   language: Python
-  short: "A Python library that treats music theory as algebra (spelled pitches, intervals, chords, keys) so genetic algorithms can harmonize Bach chorales and evolve new music. Preliminary release."
+  short: "A Python library that treats music theory as algebra (spelled pitches, intervals, chords, keys) so genetic algorithms can harmonize Bach chorales and evolve new music."
+  version: "v0.8.2"
+  note: "Designed by our lab. Built with AI assistance."
   people: ["donnelly"]

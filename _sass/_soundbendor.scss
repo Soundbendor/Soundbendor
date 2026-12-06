@@ -2832,6 +2832,8 @@ $sb-star-canvas: #003b5c;
   p { margin: 0; font-size: 0.95rem; max-width: 62rem; }
   .sb-x-foot { margin-top: auto; padding-top: 0.35rem; }
 }
+.sb-x-code-item p.sb-x-note { font-size: 0.8rem; color: var(--global-text-color-light); }
+.sb-x-version { font-size: 0.75rem; font-weight: 600; color: var(--global-text-color-light); }
 .sb-x-code-top {
   display: flex;
   flex-wrap: wrap;
@@ -2840,6 +2842,7 @@ $sb-star-canvas: #003b5c;
   gap: 0.4rem 0.8rem;
 }
 .sb-x-repo {
+  margin-right: auto; // language and version sit together on the right
   display: inline-flex;
   align-items: center;
   gap: 0.45em;
