@@ -292,6 +292,20 @@
   button: "Listen"
   icon: "comment"
 
+- name: "Bach's Toybox"
+  kind: Curiosity
+  topic: tuning
+  area: musical-structure
+  url: "https://bach-toys.streamlit.app/"
+  question: "Can a computer harmonize Bach?"
+  text: "Nine toys built on our MusicAI library: tune, analyze, harmonize and evolve Bach chorales, then try to spot the real Bach."
+  image: "img/explore/bach-toys-tile.png"
+  ground: "#423e3c"
+  tint: true
+  alt: "Four rows of colored toy bricks stepping up and down like the four voices of a chorale"
+  credit: "Picture: four voices as building blocks"
+  button: "Open the toybox"
+  icon: "cube"
 - name: "Music by Numbers"
   kind: Curiosity
   topic: tuning
