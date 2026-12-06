@@ -275,7 +275,6 @@
   credit: "Picture: twelve fifths and the Pythagorean comma (drawn 3x larger)"
   button: "Listen"
   icon: "headphones"
-  soon: true
 
 - name: "Does Your Language Sing?"
   kind: Curiosity
