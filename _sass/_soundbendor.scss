@@ -2729,6 +2729,9 @@ $sb-star-canvas: #003b5c;
   .sb-x-credit { color: rgba(0, 59, 92, 0.8) !important; }
   .sb-x-soon { color: #{$sb-star-canvas} !important; border-color: #{$sb-star-canvas}; }
 }
+// card titles are bold on Explore and Data (Patrick, 2026-12-05)
+.sb-x-section h3,
+.sb-x-section h3 a { font-weight: 700; }
 // an odd last tile spans the row: let its text use the width
 .sb-x-cur.sb-x-wide p { max-width: none; }
 .sb-x-cur-body {

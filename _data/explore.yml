@@ -142,7 +142,7 @@
   area: sound-perception
   url: "https://beethovens-ears.streamlit.app/"
   shortlink: "/beethoven/"
-  question: "How did Beethoven hear his own music?"
+  question: "How did Beethoven hear his music?"
   text: "Hear his music as his failing ears may have delivered it, from the first signs of deafness in 1801 to the Ninth Symphony in 1824. Then try his hearing loss on any sound."
   image: "img/home/beethoven-stieler-1820.jpg"
   alt: "Portrait of Beethoven holding the score of the Missa solemnis, by Joseph Karl Stieler, 1820"
@@ -248,7 +248,7 @@
   topic: hearing
   area: sound-perception
   url: "https://mic-or-machine.streamlit.app/"
-  question: "Can you tell a real sound from a generated one?"
+  question: "Is that sound real or generated?"
   text: "Half of these sounds never happened. Decide which were recorded and which a computer made, then see what gave each one away."
   image: "img/explore/mic-or-machine.png"
   ground: "#b8dde1"
