@@ -307,6 +307,20 @@
   credit: "Picture: four voices as building blocks"
   button: "Open the toybox"
   icon: "cube"
+- name: "Evolving Harmony"
+  kind: Curiosity
+  topic: tuning
+  area: musical-structure
+  url: "https://evolving-harmony.streamlit.app/"
+  question: "Can music evolve?"
+  text: "Watch a genetic algorithm grow four-part harmony from a single chord, generation by generation. Then hear every rule it breaks."
+  image: "img/explore/evolving-harmony-tile.png"
+  ground: "#463259"
+  tint: true
+  alt: "Four lines of dots start as scattered random notes and settle into steady chords, like four voices learning to harmonize"
+  credit: "Picture: four voices settling into harmony"
+  button: "Evolve a piece"
+  icon: "seedling"
 - name: "Music by Numbers"
   kind: Curiosity
   topic: tuning
