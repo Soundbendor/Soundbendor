@@ -509,6 +509,7 @@
   poster: ""
   image: "projects/2022-musicai.png"
   website: ""
+  demo: "https://bach-toys.streamlit.app/"
   code: ""
   related: []
 
