@@ -170,7 +170,7 @@
   area: sound-perception
   url: "https://sine-by-sine.streamlit.app/"
   question: "What is a sound made of?"
-  text: "Every sound is a stack of sine waves. Add pure tones one at a time and hear a buzz, a bell or an organ take shape."
+  text: "Every sound is a stack of sine waves. Add pure tones one at a time to build a buzz or an organ, then take a bell apart and retune it."
   image: "img/explore/sine-by-sine.png"
   ground: "#006a8e"
   tint: true
