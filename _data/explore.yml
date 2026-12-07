@@ -394,6 +394,19 @@
     Contents: "about 32,000 program notes, 1842–2023"
     Labels: "valence, arousal, dominance (estimated)"
 
+- name: "Xiqu Voices"
+  kind: Dataset
+  area: music-emotion
+  url: "https://github.com/Soundbendor/xiqu-voices"
+  host: GitHub
+  short: "Chinese opera singing: 52 arias and 119 recordings from 20 singers, with lyrics in the original, pinyin, Mandarin and English, plus emotion tags and sentiment labels."
+  paper: "wang2025comparative"
+  facts:
+    Contents: "52 songs, 119 recordings (4.0 hours), 20 singers"
+    Genres: "jingju 45, kunqu 4, yuju 3 songs"
+    Labels: "emotion tags, song-level sentiment"
+    License: "CC BY-NC-SA 4.0 (recordings keep their source terms)"
+
 # ---------- Code ----------
 # (newest first like Datasets; `language` shows as a pill. MusicAI has no paper of its own yet, so no "Cite:" line:
 #  citing donnelly2011evolving would point readers at the wrong work.)
