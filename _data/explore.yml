@@ -402,11 +402,11 @@
   short: "Chinese opera singing: 52 arias and 119 recordings from 20 singers, with lyrics in the original, pinyin, Mandarin and English, plus emotion tags and sentiment labels."
   paper: "wang2025comparative"
   facts:
-    Contents: "52 songs, 119 recordings (4.0 hours), 20 singers"
+    Contents: "52 songs, 119 recordings (4.0 hours)"
     Genres: "jingju 45, kunqu 4, yuju 3 songs"
     Labels: "emotion tags, song-level sentiment"
     Release: "v1.0 (first public release)"
-    License: "CC BY-NC-SA 4.0 (recordings keep their source terms)"
+    License: "CC BY-NC-SA 4.0"
 
 # ---------- Code ----------
 # (newest first like Datasets; `language` shows as a pill. MusicAI has no paper of its own yet, so no "Cite:" line:
