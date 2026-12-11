@@ -154,7 +154,7 @@
   url: "https://beethovens-ears.streamlit.app/"
   shortlink: "/beethoven/"
   question: "How did Beethoven hear his music?"
-  text: "Hear his music as his failing ears may have delivered it, from the first signs of deafness in 1801 to the Ninth Symphony in 1824. Then try his hearing loss on any sound."
+  text: "Hear his music as his failing ears may have heard it, from the first signs in 1801 to the Ninth in 1824. Then try that hearing loss on any sound."
   image: "img/home/beethoven-stieler-1820.jpg"
   alt: "Portrait of Beethoven holding the score of the Missa solemnis, by Joseph Karl Stieler, 1820"
   credit: "Portrait: Joseph Karl Stieler, 1820"
@@ -195,7 +195,7 @@
   area: sound-perception
   url: "https://endless-staircase.streamlit.app/"
   question: "Can a sound keep rising forever?"
-  text: "These sounds were built to break the rules of pitch. Decide what you hear, see how the trick works, and find out whether people from your region hear the tritone paradox go up or down."
+  text: "These sounds were built to break the rules of pitch. Decide what you hear, see how the trick works, and ask if where you grew up matters."
   image: "img/explore/endless-staircase.png"
   ground: "#4a773c"
   tint: true
@@ -226,7 +226,7 @@
   area: sound-perception
   url: "https://trust-your-ears.streamlit.app/"
   question: "Which notes belong together?"
-  text: "Two scrambled scales that turn into smooth melodies, a rhythm that splits in two, a tone that carries on through a burst of noise, speech that turns into song, and the point where a rhythm turns into a pitch."
+  text: "Scrambled scales that turn into melodies, a rhythm that splits in two, speech that turns into song, and a rhythm that speeds up into a pitch."
   image: "img/explore/trust-your-ears.png"
   ground: "#c6dae7"
   tint: true
@@ -244,7 +244,7 @@
   area: sound-perception
   url: "https://what-makes-a-violin.streamlit.app/"
   question: "What makes a violin a violin?"
-  text: "Same note, same loudness, different sound. What is your ear listening to?"
+  text: "Play the same note at the same loudness on a violin and a flute, and you still know which is which. Find out what your ear is listening to."
   image: "img/explore/what-makes-a-violin.png"
   ground: "#7a6855"
   tint: true
