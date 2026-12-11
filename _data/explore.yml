@@ -244,7 +244,7 @@
   area: sound-perception
   url: "https://what-makes-a-violin.streamlit.app/"
   question: "What makes a violin a violin?"
-  text: "Play the same note at the same loudness on a violin and a flute, and you still know which is which. Find out what your ear is listening to."
+  text: "Same note, same loudness, different sound. What is your ear listening to?"
   image: "img/explore/what-makes-a-violin.png"
   ground: "#7a6855"
   tint: true
@@ -252,7 +252,6 @@
   credit: "Picture: Chladni figures"
   button: "Listen"
   icon: "headphones"
-  soon: true
 
 - name: "Mic or Machine?"
   kind: Curiosity
